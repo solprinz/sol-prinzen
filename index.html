@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sol Prinzen | Frontend Developer &amp; UI Designer</title>
+    <meta
+      name="description"
+      content="Portfolio de Sol Prinzen: Frontend Developer con base en diseño UX/UI. Proyectos web y mobile con React, React Native y Kotlin."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="img/favicon-SP.png" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="#inicio"><i>SP</i><span>Sol Prinzen</span></a>
+        <nav aria-label="Principal">
+          <a href="#proyectos">Proyectos</a
+          ><a href="#habilidades">Habilidades</a
+          ><a href="#formacion">Formación</a><a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="wrap">
+          <div>
+            <h1>Sol <span>Prinzen</span></h1>
+            <p class="role">Frontend Developer con base en diseño UX/UI.</p>
+            <p class="lead">
+              Desarrollo interfaces web y mobile, pensadas para que sean claras
+              y accesibles. Estoy cursando la Tecnicatura en Desarrollo de
+              Software y busco mi primera posición como Frontend Jr.
+            </p>
+            <div class="btns">
+              <a class="btn main" href="CV_Sol_Prinzen_Frontend.pdf" download
+                >Descargar CV</a
+              >
+              <a class="btn" href="#proyectos">Ver proyectos</a>
+              <a class="btn" href="#contacto">Contactame</a>
+            </div>
+          </div>
+          <div class="avatar-box">
+            <div class="blob">
+              <b>SP</b
+              ><img
+                src="img/FotoSol.jpg"
+                alt="Foto de Sol Prinzen"
+                onerror="this.remove()"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyectos">
+        <div class="wrap">
+          <h2>Proyectos</h2>
+          <p class="muted">
+            Una selección de los proyectos que fui desarrollando a lo largo de
+            mi formación, integrando lo aprendido en diversos cursos y materias
+            académicas.
+          </p>
+          <div
+            class="filters"
+            id="filters"
+            role="group"
+            aria-label="Filtrar proyectos"
+          ></div>
+          <div class="grid" id="grid"></div>
+          <p class="more">
+            <a
+              class="btn"
+              href="https://github.com/solprinz"
+              target="_blank"
+              rel="noopener"
+              >Ver todos en GitHub</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section id="habilidades">
+        <div class="wrap">
+          <h2>Habilidades</h2>
+          <div class="cols">
+            <div class="box">
+              <h3>Frontend y mobile</h3>
+              <div class="pills">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span
+                ><span>React</span><span>React Native</span><span>Kotlin</span
+                ><span>SASS</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <div class="box">
+              <h3>Backend y datos</h3>
+              <div class="pills">
+                <span>Node.js</span><span>Firebase</span><span>Firestore</span
+                ><span>SQLite</span>
+              </div>
+            </div>
+            <div class="box">
+              <h3>Diseño</h3>
+              <div class="pills">
+                <span>Figma</span><span>UX/UI</span><span>Photoshop</span
+                ><span>Illustrator</span><span>CorelDRAW</span>
+              </div>
+            </div>
+            <div class="box">
+              <h3>Herramientas</h3>
+              <div class="pills">
+                <span>Git</span><span>GitHub</span><span>VS Code</span
+                ><span>Android Studio</span><span>Vercel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacion">
+        <div class="wrap about">
+          <div>
+            <h2>Sobre mí</h2>
+            <p>
+              Vengo del diseño y me fui metiendo cada vez más en el código. Me
+              gusta que lo que construyo se vea bien y además funcione bien, y
+              por eso trabajo con las dos cabezas: la de diseñadora y la de
+              desarrolladora.
+            </p>
+            <p>
+              Sigo formándome con cursos aparte de la tecnicatura y estoy
+              abierta a cualquier oportunidad en IT, con foco en frontend. Hablo
+              español, inglés (B1) e italiano (B1).
+            </p>
+          </div>
+          <div class="box">
+            <h3>Formación y cursos</h3>
+            <ul class="tl">
+              <li>
+                <b>Tecnicatura Superior en Desarrollo de Software</b
+                ><small>IFTS N.º 29 · 2025 – actualidad</small>
+              </li>
+              <li><b>Node.js</b><small>Talento Tech · 2026</small></li>
+              <li><b>React Native</b><small>Coderhouse · 2024</small></li>
+              <li>
+                <b>Diplomatura en Marketing Digital</b><small>UTN · 2023</small>
+              </li>
+              <li>
+                <b>Desarrollo Front End React</b
+                ><small>Coderhouse · 2022 – 2023</small>
+              </li>
+              <li><b>Diseño UX/UI</b><small>Coderhouse · 2022</small></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact">
+        <div class="wrap">
+          <h2>Contacto</h2>
+          <p>¿Tenés alguna consulta o propuesta? ¡Escribime!</p>
+          <div class="btns">
+            <a class="btn main" href="mailto:solagustina.pr@gmail.com"
+              >solagustina.pr@gmail.com</a
+            >
+
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/sol-prinzen/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+            <a
+              class="btn"
+              href="https://github.com/solprinz"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </div>
+          <p id="copied" role="status"></p>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Sol Prinzen</footer>
+
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
