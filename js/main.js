@@ -71,13 +71,3 @@ function filters() {
 }
 filters();
 render();
-
-$("#copy").onclick = async () => {
-  const msg = $("#copied");
-  try {
-    await navigator.clipboard.writeText("solagustina.pr@gmail.com");
-    msg.textContent = "¡Mail copiado!";
-  } catch (e) {
-    msg.textContent = "solagustina.pr@gmail.com";
-  }
-};

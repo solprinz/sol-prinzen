@@ -34,6 +34,18 @@ Portfolio personal desarrollado para presentar mi perfil como **Frontend Develop
 
 ---
 
+##Contacto
+
+- **Portfolio**: portfolio-sol-prinzen.vercel.app
+
+- **LinkedIn**: linkedin.com/in/sol-prinzen
+
+- **GitHub**: @solprinz
+
+- **Email**: solagustina.pr@gmail.com
+
+---
+
 ## Autora
 
 Sol Prinzen - 2026
