@@ -1,4 +1,6 @@
-/* ARCHIVO DE PROYECTOS: acá es donde se agregan los nuevos. */
+/* ARCHIVO DE PROYECTOS: acá es donde se agregan los nuevos.
+   Cada proyecto lleva sus textos en español y, dentro de en:{ ... }, los textos en inglés
+   (title, desc, role, note, demoLabel). Si falta en:{...}, la página en inglés muestra el español. */
 
 const PROJECTS = [
   {
@@ -12,6 +14,12 @@ const PROJECTS = [
     code: "https://github.com/solprinz/polideportivo-demo",
     note: "Versión demo de un sistema en uso real, clonada con datos ficticios por privacidad.",
     img: "img/Polideportivo.jpg",
+    en: {
+      title: "Sports Center Scheduler",
+      desc: "Replaces the Excel spreadsheet of a municipal sports center: it builds the shifts and calculates salaries automatically.",
+      role: "Real project · individual idea and development.",
+      note: "Demo version of a system in real use, cloned with fictional data for privacy.",
+    },
   },
   {
     title: "Living Charly",
@@ -23,6 +31,10 @@ const PROJECTS = [
     demo: "https://livingcharly.com.ar/",
     code: "https://github.com/solprinz/livingcharly",
     img: "img/LivingCharly.jpg",
+    en: {
+      desc: "Corporate website running in production.",
+      role: "Real Project at Coderhouse, together with UX/UI students.",
+    },
   },
   {
     title: "LUMOS",
@@ -33,6 +45,10 @@ const PROJECTS = [
     demo: "https://reactjsprinzen.vercel.app/",
     code: "https://github.com/solprinz/LUMOS",
     img: "img/Lumos.jpg",
+    en: {
+      desc: "E-commerce site with a shopping cart and cloud services integration.",
+      role: "Final project of the React JS course · Coderhouse (2022–2023).",
+    },
   },
   {
     title: "Hallows Code",
@@ -43,6 +59,10 @@ const PROJECTS = [
     demo: "https://tp2-grupo20.vercel.app/",
     code: "https://github.com/solprinz/tp2-grupo20",
     img: "img/HallowsCode.jpg",
+    en: {
+      desc: "Harry Potter–themed web app with an interactive spellbook and a bestiary that queries a public API live.",
+      role: "Group project for Web Systems Development (Front End) · IFTS No. 29 (2026).",
+    },
   },
   {
     title: "KITT App · Móvil",
@@ -54,6 +74,12 @@ const PROJECTS = [
     demoLabel: "Ver prototipo",
     code: "https://github.com/solprinz/KITT-APP",
     img: "img/KittApp-mobile.jpg",
+    en: {
+      title: "KITT App · Mobile",
+      desc: "Mobile app to post and manage cat adoptions.",
+      role: "React Native course · Coderhouse (2024). Previously designed in Figma (UX/UI course, 2022).",
+      demoLabel: "View prototype",
+    },
   },
   {
     title: "KITT App · Web",
@@ -64,6 +90,10 @@ const PROJECTS = [
     demo: "https://kitt-app.vercel.app/",
     code: "https://github.com/solprinz/KittApp-Web",
     img: "img/KittApp-web.jpg",
+    en: {
+      desc: "Web version of the same adoption app.",
+      role: "Same design, built with JavaScript.",
+    },
   },
   {
     title: "Sunny Reef Store",
@@ -74,6 +104,10 @@ const PROJECTS = [
     demo: "https://sunny-reef.vercel.app/login",
     code: "https://github.com/solprinz/sunny-reef",
     img: "img/SunnyReef.jpg",
+    en: {
+      desc: "REST API and web panel to manage the catalog of a diving equipment store, with login and cloud data.",
+      role: "Final project of the Node.js course · Talento Tech (2026).",
+    },
   },
   {
     title: "Club Deportivo Emma",
@@ -83,6 +117,11 @@ const PROJECTS = [
     stack: ["Kotlin", "SQLite", "Android Studio"],
     code: "https://github.com/solprinz/ClubDeportivo_Emma",
     img: "img/ClubEmma.jpg",
+    en: {
+      title: "Emma Sports Club",
+      desc: "Native Android app to manage club members, with a local database.",
+      role: "Group project for Mobile App Development · IFTS No. 29 (2026).",
+    },
   },
   {
     title: "Gimnera",
@@ -93,5 +132,9 @@ const PROJECTS = [
     demo: "https://gimnera.netlify.app/",
     code: "https://github.com/solprinz/GIMNERA",
     img: "img/Gimnera.jpg",
+    en: {
+      desc: "Institutional and promotional website.",
+      role: "Final project of the Web Development module · Coderhouse (2022).",
+    },
   },
 ];
